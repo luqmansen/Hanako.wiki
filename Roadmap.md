@@ -1,5 +1,3 @@
-# Roadmap
-
 This is the roadmap for this project, mainly this project was intended for my learning project, what matter the most was to be able to implement as much as tech stack as possible. So here is the list that i created for the tech stack that i want to implement
 
 
