@@ -1,5 +1,6 @@
-## Heroku
+## Heroku (Deprecated)
 
+This deployment method no longer supported since Hanako is walking towards microservice architecture
 ___
 ##### Prequites
 1. Heroku-cli installed on your machine 
