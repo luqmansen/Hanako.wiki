@@ -14,8 +14,7 @@ This is the roadmap for this project, mainly this project was intended for my le
 - [ ] ~~apache mesos~~ Kubernetes
 - [ ] Ansible
 - [X] ~~Jenkins~~ ~~TravisCI~~- Github actions
-- [ ] ~~Nagios~~
-- [ ] Prometheus
+- [ ] ~~Nagios~~ Prometheus
 - [ ] Jaeger - WIP
 - [ ] ELK
 - [ ] NGINX
